@@ -50,7 +50,7 @@ function App() {
     formData.append('file', file);
 
     try {
-      const response = await fetch('http://localhost:8000/api/v1/analyze-upload', {
+      const response = await fetch('https://web-production-0ac23.up.railway.app/api/v1/analyze-upload', {
         method: 'POST',
         body: formData,
       });
@@ -90,7 +90,7 @@ function App() {
     const formData = new FormData();
     formData.append('file', compressedFile);
 
-    const response = await fetch('http://localhost:8000/api/v1/analyze-upload', {
+    const response = await fetch('https://web-production-0ac23.up.railway.app/api/v1/analyze-upload', {
       method: 'POST',
       body: formData,
     });
